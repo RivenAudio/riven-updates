@@ -57,8 +57,8 @@
         "This release includes a number of bugfixes specific to the ANALOG device and adds some GUI features for both devices."
       ],
       "windows": {
-        "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenGUI-1.0.6/RivenGUI-X-1.0.6-WIN.zip",
-        "sha256": "782723f813a95a7fc9cd52d531a68ab49379d5bba374a07bd6b779c2bcc80d6d"
+        "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenGUI-1.0.6/RivenGUI-1.0.6-WIN.zip",
+        "sha256": "8d13ee70cc5cd746c8ad7818bc251f96fcd6673869189b7a9c32f1ae97f2eab0"
       },
       "mac": {
          "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenGUI-1.0.6/RivenGUI-1.0.6-MAC-final.zip",
