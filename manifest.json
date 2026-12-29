@@ -76,7 +76,7 @@
       ],
       "windows": {
         "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenFill-1.0.0-RC1/RivenFill-1.0.0-WIN.zip",
-        "sha256": ""
+        "sha256": "91453d676c16be8ce8dfede5c8c3a93ee4da66411cd524029f856524586fe490"
       },
       "mac": {
          "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenFill-1.0.0-RC1/RivenFill-1.0.0-MAC-final.zip",
