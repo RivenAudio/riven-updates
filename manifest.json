@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-28T18:53:00Z",
-
+  "updated": "2026-12-29T14:10:00Z",
   "app": {
     "latest": {
       "version": "1.0.3",
@@ -26,7 +25,6 @@
     },
     "message": "Android Release 1.0.3 prior to production"
   },
-
   "firmware": {
     "latest": {
       "version": "1.0.1",
@@ -50,7 +48,6 @@
       "message": ""
     }
   },
-
   "loader": {
     "latest": {
       "version": "1.0.6",
@@ -64,8 +61,26 @@
         "sha256": "782723f813a95a7fc9cd52d531a68ab49379d5bba374a07bd6b779c2bcc80d6d"
       },
       "mac": {
-        "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenGUI-1.0.6/RivenGUI-1.0.6-MAC-final.zip",
+         "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenGUI-1.0.6/RivenGUI-1.0.6-MAC-final.zip",
         "sha256": "b0d43a223ff0292e784ca064bcee84f9cf4cc9a03cfe47ccd1077c35eff72e69"
+      }
+    }
+  },
+  "fill": {
+    "latest": {
+      "version": "1.0.0-RC1",
+      "firmwareVersion": "1.0.0-RC1",
+       "message": "RivenFill Release Candidate 1 initial release",
+      "changelog": [
+        "This is the first Release Candidate for the RivenFill processor and will be superseded with V.1.0.0"
+      ],
+      "windows": {
+        "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenFill-1.0.0-RC1/RivenFill-1.0.0-WIN.zip",
+        "sha256": ""
+      },
+      "mac": {
+         "downloadUrl": "https://github.com/RivenAudio/riven-updates/releases/download/RivenFill-1.0.0-RC1/RivenFill-1.0.0-MAC-final.zip",
+        "sha256": ""
       }
     }
   }
