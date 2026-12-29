@@ -51,7 +51,7 @@
     }
   },
 
-  "app": {
+  "loader": {
     "latest": {
       "version": "1.0.6",
       "firmwareVersion": "1.0.6",
